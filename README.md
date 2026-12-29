@@ -18,14 +18,17 @@
 
 I’m a Computer Science student in Hungary, building toward a career in data science. I like turning real problems into working apps you can actually click on.
 
-| Currently exploring | Looking for |
+| Currently exploring | How I work |
 | --- | --- |
-| Machine learning, RAG, SQL and Power BI | A data science internship |
+| Machine learning, RAG, SQL and Power BI | Build it, ship it, improve it |
 
 ## ✦ Tools of the Trade
 
 **Languages & apps**
 
+![C++](https://img.shields.io/badge/C%2B%2B-0f1a1c?style=flat-square&logo=cplusplus&logoColor=f2b84b)
+![Java](https://img.shields.io/badge/Java-0f1a1c?style=flat-square&logo=openjdk&logoColor=f2b84b)
+![JavaScript](https://img.shields.io/badge/JavaScript-0f1a1c?style=flat-square&logo=javascript&logoColor=f2b84b)
 ![Python](https://img.shields.io/badge/Python-0f1a1c?style=flat-square&logo=python&logoColor=f2b84b)
 ![SQL](https://img.shields.io/badge/SQL-0f1a1c?style=flat-square&logo=sqlite&logoColor=f2b84b)
 ![Streamlit](https://img.shields.io/badge/Streamlit-0f1a1c?style=flat-square&logo=streamlit&logoColor=f2b84b)
@@ -84,6 +87,8 @@ I’m a Computer Science student in Hungary, building toward a career in data sc
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0f1a1c?style=flat-square&logo=linkedin&logoColor=f2b84b)](https://www.linkedin.com/in/husnain-shahh/)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-0f1a1c?style=flat-square&logo=gmail&logoColor=f2b84b)](mailto:hussnainshah617@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14625f,55:10282b,100:0b1416&height=110&section=footer" alt="Footer wave"/>
 
